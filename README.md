@@ -1,4 +1,12 @@
-# Conversational Voice AI Assistant
+# 🎙️ AweTails AI Voice Assistant
+
+AweTails is an AI-powered conversational voice assistant that enables natural speech-to-speech interaction using Whisper ASR, Retrieval-Augmented Generation (RAG), Llama 3.1, and text-to-speech synthesis.
+
+![Python](https://img.shields.io/badge/Python-3.11-blue)
+![Streamlit](https://img.shields.io/badge/Framework-Streamlit-red)
+![Whisper](https://img.shields.io/badge/OpenAI-Whisper-green)
+![Llama3.1](https://img.shields.io/badge/LLM-Llama%203.1-purple)
+![License](https://img.shields.io/badge/License-MIT-yellow)
 
 A real-time speech-to-speech conversational assistant built using Streamlit, Whisper ASR, and Llama 3.1.
 The system captures live voice input, converts speech to text, retrieves relevant knowledge using Retrieval Augmented Generation (RAG), generates an intelligent response using a Large Language Model, and converts the response back into natural speech.
@@ -225,13 +233,13 @@ This architecture enables real-time speech-to-speech interaction.
 
 ## Project Structure
 ```text
-AweTails_Ai-Voice-Tech
+AweTails-AI-Voice-Tech
 │
 ├── app.py
 ├── knowledge.txt
 ├── requirements.txt
-├── .env
-└── README.md
+├── README.md
+└── .gitignore
 ```
 
 **app.py**
@@ -250,7 +258,7 @@ Stores API credentials.
 
 1. **Clone the repository**
 ```bash
-git clone https://github.com/Raghuram1784/AweTails_Ai-Voice-Tech.git
+git clone https://github.com/Naini-2501/AweTails-AI-Voice-Tech.git
 ```
 
 2. **Install dependencies**
@@ -262,7 +270,7 @@ pip install -r requirements.txt
 
 **Create a .env file in the project root directory**
 ```env
-GROK_API_KEY=your_api_key_here
+GROQ_API_KEY=your_api_key_here
 ```
 
 ## Running the Application
@@ -281,3 +289,11 @@ The application will launch automatically in your browser.
 4. The system automatically detects silence and stops recording
 5. Speech is converted into text and processed by the AI model
 6. The assistant generates a response and converts it back into speech
+
+## 🚀 Future Improvements
+
+- Support multilingual conversations
+- Integrate cloud-based vector databases
+- Add voice authentication
+- Improve speech synthesis quality
+- Deploy on cloud platforms
